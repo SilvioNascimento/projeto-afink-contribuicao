@@ -41,6 +41,8 @@ Atuei como Desenvolvedor Full Stack, com foco principal na arquitetura e impleme
 
 ## Principais Atividades e Cronograma Técnico
 
+Atuação no desenvolvimento da plataforma Reflora_aê seguindo práticas ágeis (Scrum e Kanban) ao longo de todo o ciclo de vida do software:
+
 - Fase 1 (Jul–Ago/25) - Modelagem: Auxiliei no levantamento de requisitos com o cliente-piloto e fui responsável pela construção dos Diagramas de Classes (UML), definindo a arquitetura de dados e as regras de negócio do sistema;
 - Fase 2 (Set–Nov/25) - Desenvolvimento Core: Fui responsável pela implementação da lógica de negócio e APIs RESTful utilizando Java 21 e Spring Boot, além de apoiar a prototipagem de interfaces no Figma com a equipe;
 - Fase 3 (Nov–Início de Dez/25) - Integração: Executei a sincronização Full Stack e realizei ajustes essenciais no Front-end para garantir a adequação total às rotas do Back-end, refinando a linguagem do sistema para a realidade local;
